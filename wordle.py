@@ -1,6 +1,6 @@
 import random
 
-WORD_LIST = ["apple", "brain", "chair", "dance", "eagle"]
+WORD_LIST = ["apple", "brain", "chair", "dance", "eagle", "brain"]
 MAX_ATTEMPTS = 6
 
                                                                                                                         
